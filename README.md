@@ -9,7 +9,7 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-Auth-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**An AI-powered Progressive Web App that detects crop diseases from leaf images, delivers treatment recommendations in Telugu, and provides real-time market prices and weather advisories, built for rural farmers in Telangana, India.**
+**An AI-powered Progressive Web App that detects crop diseases from leaf images, delivers treatment recommendations in Telugu, and provides real-time market prices and weather advisories, built for rural farmers in Telangana, India.** 
 
 [Features](#-features) · [Demo](#-demo) · [Tech Stack](#-tech-stack) · [Installation](#-installation) · [API Docs](#-api-endpoints) · [ML Model](#-ml-model) · [Screenshots](#-screenshots)
 
